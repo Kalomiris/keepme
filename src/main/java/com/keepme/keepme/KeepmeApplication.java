@@ -10,4 +10,8 @@ public class KeepmeApplication {
 		SpringApplication.run(KeepmeApplication.class, args);
 	}
 
+    public String hello() {
+        return "Hello, World!";
+    }
+
 }
